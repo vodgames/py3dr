@@ -35,6 +35,7 @@ ipch/
 
 # Compiler and linker artifacts
 *.obj
+!models/*.obj
 *.o
 *.lib
 *.a
